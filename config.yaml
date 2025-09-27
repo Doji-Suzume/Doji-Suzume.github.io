@@ -1,8 +1,13 @@
 baseURL: "https://doji-suzume.github.io/"
 languageCode: en-us
 title: My New Hugo Site
-theme: "paper"
+theme: ["PaperMod"]
 caches:
   images:
     dir: :cacheDir/images
+
+params:
+  # defaultTheme: light
+  # defaultTheme: dark
+  defaultTheme: dark # to switch between dark or light according to browser theme
 
